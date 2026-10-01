@@ -1,3 +1,7 @@
+> **📦 This demo has moved** to [`giorgiogalassi/angular-article-demos`](https://github.com/giorgiogalassi/angular-article-demos/tree/main/demos/2026-07-09-angular-forms-advanced-patterns-part-4), together with the demos for my other Angular articles.
+>
+> [Open the new version on StackBlitz](https://stackblitz.com/github/giorgiogalassi/angular-article-demos/tree/main/demos/2026-07-09-angular-forms-advanced-patterns-part-4). This repository is archived and kept online so links in published articles keep working.
+
 # AngularFormsAdvancedPatterns
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.5.
